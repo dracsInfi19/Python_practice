@@ -1,5 +1,5 @@
 """
-Project: Simple Pattern Matching Engine
+Project: Simple Pattern Matching 
 
 Description:
 This program checks whether a given string matches a given pattern.
